@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: zeo
-  version: "6.2"
+  version: "6.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: e29c52eb9767d94b270bff4c6eca4c863fcbc46d15323686e6fb71bfe43c7899
+  sha256: 2c192d1882f40dfe879a22140c015a4cd011e149123d917509767aad4cc22a50
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
